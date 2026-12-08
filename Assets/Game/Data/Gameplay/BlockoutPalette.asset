@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02f402cc702614343829c27259a20db3, type: 3}
+  m_Name: BlockoutPalette
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Runtime.TownSystem.BlockoutPaletteSo
+  Materials:
+  - {fileID: 2100000, guid: 1a630eaa89aaf42559afe73aadf87ede, type: 2}
+  - {fileID: 2100000, guid: 35d053771677f4135afdddbf1fbc6c2d, type: 2}
+  - {fileID: 2100000, guid: a51ffd000d4304a1ebba1b612b2fafea, type: 2}
+  - {fileID: 2100000, guid: 5cd03007ec82b428193057f6d9762ebe, type: 2}
+  - {fileID: 2100000, guid: baef1535b3f70448da4f5786b633b06d, type: 2}
+  - {fileID: 2100000, guid: 7fc4c310935b24483b4e2b1983d144c6, type: 2}
+  - {fileID: 2100000, guid: 1b2d9465ac130478482d276f937bc2b3, type: 2}
+  - {fileID: 2100000, guid: 2ddc6380c6c8243c7bb004ce7bf48eae, type: 2}
+  - {fileID: 2100000, guid: 5dc9f0e7b3a894f988beb755a88541c7, type: 2}
+  - {fileID: 2100000, guid: bc5f44679c5cd4642bce134e5195b96e, type: 2}

@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 782f8abe23075411293322352801d5eb, type: 3}
+  m_Name: DayNight
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Runtime.LightingSystem.DayNightSo
+  _day:
+    SunEuler: {x: 47.3, y: 331.4, z: 0}
+    SunColor: {r: 1, g: 0.95, b: 0.86, a: 1}
+    SunIntensity: 1.35
+    ShadowStrength: 0.82
+    AmbientSky: {r: 0.55, g: 0.63, b: 0.72, a: 1}
+    AmbientEquator: {r: 0.46, g: 0.47, b: 0.43, a: 1}
+    AmbientGround: {r: 0.24, g: 0.22, b: 0.19, a: 1}
+    FogColor: {r: 0.71, g: 0.78, b: 0.85, a: 1}
+    FogStart: 147
+    FogEnd: 690
+    SkyTint: {r: 0.5, g: 0.55, b: 0.62, a: 1}
+    SkyGround: {r: 0.37, g: 0.35, b: 0.33, a: 1}
+    SkyExposure: 1.12
+    AtmosphereThickness: 0.93
+    HorizonToFog: 0.12
+    CloudLit: {r: 1, g: 0.99, b: 0.97, a: 1}
+    CloudShade: {r: 0.63, g: 0.68, b: 0.76, a: 1}
+    LampLevel: 0
+    NightVolumeWeight: 0
+  _night:
+    SunEuler: {x: 36.8, y: 141.7, z: 0}
+    SunColor: {r: 0.56, g: 0.66, b: 0.96, a: 1}
+    SunIntensity: 0.45
+    ShadowStrength: 0.55
+    AmbientSky: {r: 0.17, g: 0.21, b: 0.33, a: 1}
+    AmbientEquator: {r: 0.12, g: 0.14, b: 0.2, a: 1}
+    AmbientGround: {r: 0.07, g: 0.07, b: 0.09, a: 1}
+    FogColor: {r: 0.08, g: 0.1, b: 0.16, a: 1}
+    FogStart: 83
+    FogEnd: 510
+    SkyTint: {r: 0.08, g: 0.1, b: 0.2, a: 1}
+    SkyGround: {r: 0.03, g: 0.03, b: 0.04, a: 1}
+    SkyExposure: 0.24
+    AtmosphereThickness: 0.62
+    HorizonToFog: 1
+    CloudLit: {r: 0.2, g: 0.23, b: 0.31, a: 1}
+    CloudShade: {r: 0.08, g: 0.09, b: 0.13, a: 1}
+    LampLevel: 1
+    NightVolumeWeight: 1
+  _transitionSeconds: 4.3
+  _startAtNight: 0

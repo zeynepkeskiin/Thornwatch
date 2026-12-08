@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 604b2b4c3f34644f2a509a1412be2004, type: 3}
+  m_Name: Ambience
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Runtime.Ambience.AmbienceSo
+  _leapWaitMin: 3.7
+  _leapWaitMax: 9.3
+  _leapSeconds: 0.83
+  _leapHeight: 0.74
+  _leapLength: 1.9
+  _birdTurnSpeed: 13.7
+  _birdBob: 1.9
+  _birdWander: 7.3

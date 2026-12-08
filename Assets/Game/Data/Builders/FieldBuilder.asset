@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be7b6ad2c75e24875b14842730d7582b, type: 3}
+  m_Name: FieldBuilder
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::Game.Editor.Layout.Settings.FieldBuilderSettings
+  SoilPieceLength: 16.47
+  SoilSink: 0.06
+  RidgeTop: 0.29
+  CabbageStep: 0.82
+  PumpkinStep: 1.93
+  SunflowerStep: 0.71
+  WeedStep: 1.37
+  PatchScale: 0.13
+  PatchGap: 0.31
+  RandomGap: 0.09
+  SideJitter: 0.11
+  SunflowerFacing: 121.7
+  SunflowerFacingJitter: 17.3
+  GateSwing: 71.4
+  LooseHayShare: 0.27

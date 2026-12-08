@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e79bcf83e02c473e8dd891053e781af, type: 3}
+  m_Name: PlayerCamera
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Runtime.CameraSystem.PlayerCameraSo
+  MouseSensitivity: 0.12
+  StickSensitivity: 160
+  ModeBlendTime: 0.6
+  ShoulderDistance: 3.2
+  ShoulderOffset: {x: 0.6, y: 0, z: 0}
+  ShoulderVerticalArm: 0.2
+  ShoulderFov: 55
+  ShoulderPitchMin: -30
+  ShoulderPitchMax: 70
+  ShoulderStartPitch: 12
+  ShoulderCollisionRadius: 0.2
+  ShoulderObstacleLayers:
+    serializedVersion: 2
+    m_Bits: 5633
+  FarFov: 40
+  FarPitchMin: 50
+  FarPitchMax: 72
+  FarStartPitch: 60
+  FarDistanceMin: 22
+  FarDistanceMax: 40
+  FarStartDistance: 30
+  FarZoomStep: 2

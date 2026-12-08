@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e22add01163744a9d93c655c22cdc8b6, type: 3}
+  m_Name: WearBuilder
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::Game.Editor.Layout.Settings.WearBuilderSettings
+  ScorchedLayer: 6
+  BurntHouseHeight: 4.3
+  ScorchMargin: 3.1
+  ScorchStrength: 0.93
+  ScorchCore: 0.62
+  RubbleStep: 2.9
+  CaravanOut: 27.3
+  CartOffRoad: 2.1
+  RoadKeep: 0.4
+  DirtLayer: 1
+  CobbleLayer: 2
+  EarthBand: 2.7
+  EarthStrength: 0.92

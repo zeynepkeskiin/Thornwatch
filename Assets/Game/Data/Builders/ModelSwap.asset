@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9722d2df558034f018a6c426ecc33b3a, type: 3}
+  m_Name: ModelSwap
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::Game.Editor.Layout.Settings.ModelSwapSettings
+  FitMinScale: 0.72
+  FitMaxScale: 1.34
+  WallTile: 5
+  WallModelHeight: 5
+  BridgeTile: 5.5
+  BridgeRailTile: 5.01
+  BridgeRailInset: 0.2
+  BridgeRailScaleY: 1.12
+  BridgeRailHeight: 1.38
+  BridgeDeckUnderside: 0.3
+  BridgeLogLength: 6.16
+  BridgeLogThickness: 0.62
+  BridgeLogRadius: 0.2
+  BridgeCapOverhang: 0.7
+  BridgePostInset: 0.35
+  BridgePostSink: 0.4
+  TowerPlinthShare: 0.43
+  WaystonePlinthHeight: 3.37
+  WaystoneCrystalScale: 1.34
+  FencePanelLength: 2.47
+  FenceLeanPercent: 24
+  FenceSunkPercent: 19
+  FenceLeanMin: 5.3
+  FenceLeanMax: 15.7
+  FenceSinkMin: 0.14
+  FenceSinkMax: 0.43
+  FenceSagMax: 6.2
+  FenceYawJitter: 3.1
+  FountainScale: 1.42
+  RunePlinthScale: 0.62
+  RuneCrystalScale: 0.78
+  FountainLightHeight: 3.4
+  FountainLightRange: 11.3
+  FountainLightIntensity: 2.6
+  WallHeightJitter: 0.08
+  WallYawJitter: 1.6
+  WallOffsetJitter: 0.18
+  BrokenShare: 0.11
+  TimberShare: 0.09
+  TimberPatchHeight: 0.74
+  FortificationChance: 0.13
+  PalisadeHeightJitter: 0.06
+  GateStoneReach: 12.6
+  InnProbeHeight: 1.1
+  InnProbeStep: 6
+  SettleGapMin: 0.2
+  SettleGapMax: 1.4

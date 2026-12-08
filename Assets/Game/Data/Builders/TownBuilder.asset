@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d5b9ae69d53c948ec8b71a20d606d54e, type: 3}
+  m_Name: TownBuilder
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::Game.Editor.Layout.Settings.TownBuilderSettings
+  Seed: 7341
+  GapMin: 5.2
+  GapMax: 7.9
+  SetbackMin: 1.1
+  SetbackMax: 2.4
+  RoadClear: 0.7
+  BoundaryMargin: 2.9
+  RowPairChance: 0.34
+  PlotYawJitter: 3.7
+  ProbeStep: 1.7
+  HouseFrontMin: 8.3
+  HouseFrontMax: 13.7
+  HouseDepthMin: 7.4
+  HouseDepthMax: 11.6
+  HouseHeightMin: 5.2
+  HouseHeightMax: 8.9
+  OldWallThickness: 3.7
+  OldWallHeight: 8.6
+  OldWallSegment: 7.3
+  WallTowerSize: 7.6
+  WallTowerHeight: 13.4
+  PalisadeThickness: 0.9
+  PalisadeHeight: 4.7
+  PalisadeSegment: 3.7
+  RuinSegments: 3
+  TowerHeight: 37.6
+  TowerWidth: 9.3
+  SettleFalloff: 4.3
+  BlockerHeight: 6.4
+  BlockerThickness: 0.9
+  BankOffset: 0.6
+  VestibuleLength: 21.3
+  VestibuleHalf: 7.2
+  ExitOffset: 6.3
+  BridgeOverhang: 3.4
+  BridgeTopY: -0.4
+  FieldFenceHeight: 1.1
+  FieldFenceThickness: 0.25
+  FieldFenceSegment: 2.47
+  FieldClear: 2.3
+  FieldFenceMissingPercent: 9
+  JettyOnLand: 1.6
+  JettyAboveBank: 0.12
+  SpiralStep: 1.7
+  SpiralRadius: 26.3
+  FountainBox: 6.1
+  FountainHeight: 0.9
+  RuneRing: 6.7
+  RuneBox: 0.9
+  RuneHeight: 1.15
+  ArrivalRing: 4.9
+  SpawnHalfView: 44
+  SpawnStepBack: 0.9
+  SpawnMaxBack: 7.3

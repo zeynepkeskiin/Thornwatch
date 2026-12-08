@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43d22b692dff44640a0166df8b4f90c1, type: 3}
+  m_Name: DetailScatter
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::Game.Editor.Layout.Settings.DetailScatterSettings
+  DetailResolution: 512
+  PatchResolution: 32
+  Seed: 8817
+  DetailDistance: 83
+  WheatStraw: 6
+  Grass: 0
+  Dirt: 1
+  Cobble: 2
+  Gravel: 3
+  Forest: 4
+  Scorched: 6
+  GrassDark: 7
+  Rock: 8
+  RoadEdgeBand: 1.7
+  RiverReedBand: 2.6
+  BuildingBand: 1.9
+  TreeBaseBand: 1.85
+  BridgeClear: 0.8
+  WallFootBand: 2.3
+  BareFootBand: 1.15
+  GridCell: 8

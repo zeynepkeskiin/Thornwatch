@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef267d41ba4834cd1a95f8d05acec4bf, type: 3}
+  m_Name: LightingBuilder
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::Game.Editor.Layout.Settings.LightingBuilderSettings
+  LampScale: 1.42
+  RoadKeepOut: 0.9
+  PavingKeepOut: 0.7
+  LampStepMin: 20.7
+  LampStepMax: 27.9
+  LampFromKerb: 1.25
+  LampGateClear: 9.4
+  LampSpacing: 7.3
+  SquareLampStep: 16.3
+  SquareLampInset: 1.1
+  LampIntensity: 4.3
+  LampRange: 11.7
+  TorchIntensity: 4.1
+  TorchRange: 9.2
+  BrazierIntensity: 3.9
+  BrazierRange: 10.3
+  WindowIntensity: 2.7
+  WindowRange: 7.1
+  WindowOut: 0.7
+  WindowHeight: 2.4
+  RoadTorchStepMin: 33.7
+  RoadTorchStepMax: 46.3
+  RoadTorchReach: 230
+  HutFireOut: 4.6
+  ForestCampCount: 4
+  ForestCampRingMin: 128
+  ForestCampRingMax: 214
+  ForestCampClear: 4.3

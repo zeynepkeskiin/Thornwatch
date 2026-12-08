@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ec3f71166500415e84edf6aa1053dc9, type: 3}
+  m_Name: BoundaryBuilder
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::Game.Editor.Layout.Settings.BoundaryBuilderSettings
+  SideStepMin: 1.3
+  SideStepMax: 2.9
+  SideJitter: 1.1
+  BankStepMin: 1.2
+  BankStepMax: 2.4
+  BankJitter: 0.5
+  BoulderMin: 4.3
+  BoulderMax: 9.7
+  RiverBlockerAbove: 2.2
+  GateBlockerAbove: 3.3
+  CloudDomeRadius: 1380

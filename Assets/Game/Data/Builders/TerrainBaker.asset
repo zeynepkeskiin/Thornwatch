@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 612020561705d4080bdc748cfd0966d2, type: 3}
+  m_Name: TerrainBaker
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::Game.Editor.Layout.Settings.TerrainBakerSettings
+  Size: 512
+  Height: 120
+  BaseY: -20
+  HeightRes: 513
+  AlphaRes: 1024
+  TiltPerMetre: 0.015
+  TownNoiseAmp: 0.6
+  TownNoiseScale: 0.02
+  TownFloor: -0.8
+  FootRise: 2.5
+  FootBand: 20
+  MountainAmp: 58
+  MountainStart: 8
+  MountainSpan: 150
+  MountainPower: 1.35
+  FootWarpAmp: 12
+  FootWarpScale: 0.012
+  EastHillAmp: 30
+  EastHillStartX: 160
+  EastHillEndX: 245
+  DetailAmp: 2.2
+  DetailScale: 0.04
+  CragHeight: 7
+  CragSigma: 7
+  CragNorthShift: 2
+  BedY: -3.2
+  BankTopY: -1
+  BankSlope: 4
+  RiverBlend: 6
+  RiverBlendGrowth: 0.5
+  RiverBlendMax: 40
+  BridgeDeckY: -0.4
+  BridgeApproach: 8
+  BridgeBankKeep: 0.6
+  RoadSettle: 0.3
+  RoadBand: 1.5
+  RoadSmoothWindow: 12
+  SampleStep: 2
+  WidthBreath: 0.13
+  WidthBreathWavelength: 31
+  WanderFrequency: 0.027
+  WanderAmplitude: 0.7
+  JunctionOverlap: 3.4
+  MainStreetPriority: 2.6
+  MudMaxSlope: 6.5
+  CellSize: 8
+  Droplets: 70000
+  DropletLife: 30
+  Inertia: 0.05
+  Capacity: 4
+  MinCapacity: 0.01
+  Deposit: 0.3
+  Erode: 0.3
+  Evaporate: 0.01
+  Gravity: 4
+  ErosionMaskStart: 25
+  ErosionMaskFull: 60
+  Grass: 0
+  Dirt: 1
+  Cobble: 2
+  Gravel: 3
+  Forest: 4
+  Mud: 5
+  GrassDark: 7
+  Rock: 8
+  RockSlopeStart: 33
+  RockSlopeFull: 47
+  CobbleRunOutside: 27
+  KerbEdge: 0.22
+  RutOffset: 1.35
+  RutHalfWidth: 0.32
+  RutStrength: 0.3
