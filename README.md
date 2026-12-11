@@ -3,7 +3,7 @@
 ### Day & Night Lighting System
 
 <p align="center">
-  <img src="day.webp" width="49%">
+  <img src="Ekran Görüntüsü (534).png" width="49%">
   <img src="night.webp" width="49%">
 </p>
 
