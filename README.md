@@ -1,19 +1,9 @@
-## Screenshots
 
 ### Day & Night Lighting System
-
-<p align="center">
-  <img src="Ekran Görüntüsü (534).png" width="49%">
-  <img src="night.webp" width="49%">
-</p>
 
 Day and night environments featuring dynamic lighting transitions, atmospheric effects, street lighting and chimney smoke.
 
 ### Town Layout & Level Design
-
-<p align="center">
-  <img src="overview.webp" width="100%">
-</p>
 
 An aerial view of Thornwatch, showcasing the medieval town layout, central square, watchtower, surrounding forest and interconnected pathways.
 ## Screenshots<img width="1609" height="956" alt="Ekran Görüntüsü (594)" src="https://github.com/user-attachments/assets/a6857f39-1958-40aa-8603-0362a4f2cf95" />
